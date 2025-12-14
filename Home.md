@@ -10,5 +10,3 @@
 
 👉 [Start XM + ELITE10](https://affs.click/L6qln)
 
-→ Commit message: "docs: XM ELITE10 homepage"
-→ Save Page
