@@ -5,6 +5,10 @@
 [![XM ELITE10](https://img.shields.io/badge/XM-ELITE10-brightgreen)](https://affs.click/L6qln)
 [![Countries](https://img.shields.io/badge/12%2B-Countries-blue)](Home.md)
 
+## Managed by MonarchForex
+
+This XM Partner Code ELITE10 project is managed by [MonarchForex.io](https://monarchforex.io/) – official XM partner providing global rebate & cashback programs.
+
 ## 🌍 Country Guides (XM Partner Code)
 
 - [XM Global Thailand](XM-Global-Thailand)
