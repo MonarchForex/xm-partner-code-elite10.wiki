@@ -122,3 +122,7 @@ ELITE10 **គ្មានថ្លៃ**។ រក្សាប្រាក់ច�
 ---
 
 *ការព្រមាន៖ ការពាណិជ្ជកម្ម forex/CFD មានហានិភ័យខ្ពស់។ លទ្ធផលមុនមិនធានាអនាគត។ ប្រើតែដើមទុនអាចខាញ់បាន។ អានលក្ខខណ្ឌ XM ពេញលេញ។*
+
+---
+
+Managed by [MonarchForex.io](https://monarchforex.io/) – XM Global ELITE10 partner for this country.
