@@ -37,9 +37,17 @@
 
 **Supports:** Scalping • HFT • EAs • Hedging • Copy Trading
 
+
 ## 🚀 Quick Start XM Partner Code ELITE10
 
 ### Step 1: Register
 
 👉 [Start XM + ELITE10](https://affs.click/L6qln)
 
+### Step 2: Deposit & Bonus
+
+Local payments (TrueMoney/CIH Pay/etc)
+
+100% Deposit Bonus auto-applies
+
+Daily rebates start immediately
