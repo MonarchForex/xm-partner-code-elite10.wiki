@@ -5,9 +5,13 @@
 [![XM ELITE10](https://img.shields.io/badge/XM-ELITE10-brightgreen)](https://affs.click/L6qln)
 [![Countries](https://img.shields.io/badge/12%2B-Countries-blue)](Home.md)
 
-## Managed by MonarchForex
+## Partner & Rebate Manager
 
-This XM Partner Code ELITE10 project is managed by [MonarchForex.io](https://monarchforex.io/) – official XM partner providing global rebate & cashback programs.
+All XM Partner Code ELITE10 multi-country guides are operated by  
+**MonarchForex.io** – official XM Global partner providing rebate & cashback programs.
+
+🌐 Website: https://monarchforex.io/
+
 
 ## 🌍 Country Guides (XM Partner Code)
 
