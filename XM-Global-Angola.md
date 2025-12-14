@@ -78,3 +78,5 @@ Sim. Os traders podem criar uma conta adicional na XM dentro da sua Área de Mem
 O cashback da XM é normalmente pago diariamente e creditado automaticamente através da XM MyWallet na Área de Membros, depois que as operações são fechadas e registadas pelo sistema de rebate.
 
 ---
+
+Managed by [MonarchForex.io](https://monarchforex.io/) – XM Global ELITE10 partner for this country.
