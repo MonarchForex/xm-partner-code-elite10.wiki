@@ -79,3 +79,7 @@ Cashback is usually paid daily and credited automatically through XM MyWallet in
 
 **Join XM Global With Rebates Program**  
 Start your XM trading account with partner benefits and automatic cashback here: [Join XM Global With Rebates Program](https://affs.click/L6qln)
+
+---
+
+Managed by [MonarchForex.io](https://monarchforex.io/) – XM Global ELITE10 partner for this country.
