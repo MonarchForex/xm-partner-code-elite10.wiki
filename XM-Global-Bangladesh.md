@@ -122,3 +122,7 @@ Open XM account + get **$30 instant + daily rebates**:
 ---
 
 *Disclaimer: Trading forex/CFDs carries significant risk. Past performance ≠ future results. Only trade with disposable capital. Read XM's full terms before participating in promotions.*
+
+---
+
+Managed by [MonarchForex.io](https://monarchforex.io/) – XM Global ELITE10 partner for this country.
