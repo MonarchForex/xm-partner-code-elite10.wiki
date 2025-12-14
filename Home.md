@@ -12,6 +12,10 @@ All XM Partner Code ELITE10 multi-country guides are operated by
 
 🌐 Website: https://monarchforex.io/
 
+## XM Partners Program
+
+Start Earning from traders referred by you
+- [Join XM Partner Program](How-to-get-xm-partner-code-full-guide)
 
 ## 🌍 Country Guides (XM Partner Code)
 
