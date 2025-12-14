@@ -1,12 +1,20 @@
 # 🚀 XM Partner Code ELITE10 Wiki
 
-**12 Country Guides** | $30 Bonus | Lifetime Rebates
-
 ## Country Guides
-- [Thailand](thailand-guide)
-- [Korea](korea-guide) 
-- [UAE](uae-guide)
-- [Morocco](morocco-guide)
+
+- [XM Global Thailand](XM-Global-Thailand)
+- [XM Global South Korea](XM-Global-South-Korea)
+- [XM Global United Arab Emirates (UAE)](XM-Global-United-Arab-Emirates-(UAE))
+- [XM Global Morocco](XM-Global-Morocco)
+- [XM Global Malaysia](XM-Global-Malaysia)
+- [XM Global Vietnam](XM-Global-Vietnam)
+- [XM Global Hong Kong](XM-Global-Hong-Kong)
+- [XM Global Taiwan](XM-Global-Taiwan)
+- [XM Global Turkey](XM-Global-Turkey)
+- [XM Global South Africa (XMZA)](XM-Global-South-Africa-(XMZA))
+- [XM Global Cambodia](XM-Global-Cambodia)
+- [XM Global Bangladesh](XM-Global-Bangladesh)
+
 
 👉 [Start XM + ELITE10](https://affs.click/L6qln)
 
