@@ -15,7 +15,7 @@
 - [XM Global Cambodia](XM-Global-Cambodia)
 - [XM Global Bangladesh](XM-Global-Bangladesh)
 - [XM Global Indonesia](XM-Global-Indonesia)
-
+- [XM Global Malaysia](XM-Global-Malaysia)
 
 👉 [Start XM + ELITE10](https://affs.click/L6qln)
 
