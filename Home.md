@@ -72,3 +72,10 @@ Primary: "XM Partner Code" | "XM Global Code" | "ELITE10"
 Secondary: "XM rebate" | "forex cashback" | "trading bonus"
 Local: "XM Thailand" | "XM Korea" | "XM UAE" | "XM Morocco" | "XM Algeria" | "XM Angola" | "XM Bangladesh" | "XM Indonesia" | "XM Malaysia" | "XM Hong Kong" | "XM South Africa" | "XM India" | "XM Vietnam" | "XM Taiwan" | "XM Turkey"
 
+
+## 📈 Why ELITE10 Dominates
+✅ $30 FREE start (no deposit)
+✅ Up to 90% trading cost reduction
+✅ Works with ALL strategies (scalping/EAs)
+✅ Local payments EVERY country
+✅ 24/5 multi-language support
